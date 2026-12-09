@@ -20,4 +20,4 @@ Screenshot
 
 Career Map Discussion
 
-An upsert is when a database checks if a record already exists. If it does, the database updates it, and if it doesn't, a new record is added. This makes managing records more efficient and easier because both actions can be handled together. In my gradebook program, a similar idea is used because it checks whether a student exists before allowing a new one to be added.
+An upsert is when a database checks if a record is already there, and if it is, it gets updated, and if not, a new one gets created. Databases use it because doing both in one step is easier and helps avoid duplicate records. My gradebook program does part of this since it looks up a student first before asking the user to add a new one. In the real world, an online store does this when it checks if your email already has an account before asking you to create a new one.
