@@ -20,7 +20,7 @@ Screenshot
 
 Career Map Discussion
 
-An ETL pipeline takes data from somewhere, cleans or organizes it, and then loads it where it can be used. An ETL pipeline saves the data first and then makes changes to it after. My Hero Builder program is similar to ETL since it makes sure the inputs are valid before saving them to a file. In the real world, a bank might check that account information is filled out correctly before saving them.
+An ETL pipeline takes data from somewhere, cleans or organizes it, and then loads it where it can be used. An ELT pipeline saves the data first and then makes changes to it after. My Hero Builder program is similar to ETL since it makes sure the inputs are valid before saving them to a file. In the real world, a bank might check that account information is filled out correctly before saving them.
 
 AI Assistance
 
