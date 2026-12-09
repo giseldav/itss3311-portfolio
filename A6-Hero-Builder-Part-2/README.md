@@ -16,7 +16,7 @@ Follow the instructions to enter your character information.
 
 Screenshot
 
-
+![A6 program running](A6-Screenshot.png)
 
 Career Map Discussion
 
