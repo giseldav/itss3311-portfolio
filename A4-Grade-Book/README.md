@@ -15,6 +15,7 @@ Run the program.
 Enter a student name when asked.
 
 Screenshot
+
 ![A4 program running](A4-Screenshot.png)
 
 Career Map Discussion
