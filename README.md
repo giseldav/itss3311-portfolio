@@ -4,9 +4,9 @@ Name: Gisel Davenport
 
 Resume Highlights
 
-A4 Student Grade Book Lookup: Built a Python grade book that lets users look up or add students and shows their average, highest score, and how many scores are above average.
+A4 Student Gradebook Lookup: Built a Python grade book that lets users look up or add students and shows their average, highest score, and how many scores are above average.
 
-A5 Hero Builder: Created a Python game program with a menu where users can create characters, roll weapon damage, and level up using functions I wrote.
+A5 Hero Builder: Created a Python game program with a menu where users can create characters, roll weapon damage, and level up using functions.
 
 A6 Hero Builder Part 2: Improved my Hero Builder by using regular expressions to check names, IDs, and emails and adding a way to save and load characters from a file.
 
