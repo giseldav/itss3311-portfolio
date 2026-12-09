@@ -8,7 +8,7 @@ How to Run
 
 Python must be installed.
 
-Open the file in a Python editor.
+Open the file in VS code.
 
 Run the program.
 
