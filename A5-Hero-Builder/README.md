@@ -20,7 +20,7 @@ Screenshot
 
 Career Map Discussion
 
-Well designed functions return values instead of printing them because the results can be used somewhere else in the program. This makes the functions more flexible since the returned information can be stored or used in calculations. In my Hero Builder program, functions return results like the damage total and the hero's new level. The program can then use those results when performing different actions.
+Well designed functions return values instead of printing them so the results can be used in other parts of the program. This makes the functions more flexible because information can be saved or used for calculations. In my Hero Builder program, the functions return things like the hero's new level and damage. A payment app could also do this by returning the total so it can be shown on a receipt or saved.
 
 AI Assistance
 
