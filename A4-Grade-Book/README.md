@@ -2,7 +2,7 @@ A4 - Student Gradebook Lookup
 
 What This Program Does
 
-This Python program manages student grades through a dictionary. Users can look up a student's grades, find their average, highest score, scores above average, and arrange grades in descending order. If a student can't be found in the dictionary, the program asks the user if they want to enter the student information into the gradebook.
+This Python program manages student grades through a dictionary. Users can look up a student's grades, find their average, highest score, scores above average, and arrange grades in descending order. If a student can't be found in the dictionary, the program asks the user if they want to enter the new student information into the gradebook.
 
 How to Run
 
