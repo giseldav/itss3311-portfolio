@@ -16,7 +16,7 @@ Choose an option from the menu and follow the instructions.
 
 Screenshot
 
-
+![A5 program running](A5-Screenshot.png)
 
 Career Map Discussion
 
